@@ -1,0 +1,32 @@
+# Mischa Wright Insurance Agency (Preview — Editorial Edition)
+
+> Independent, education-first Long-Term Care Insurance advisory led by Mischa Wright, CLTC® (RamseyTrusted Long-Term Care Pro). Nevada-based. Licensed in all 50 states.
+
+## Identity
+- Agency: Mischa Wright Insurance Agency (Mr Wright Insures / Trusted LTC)
+- Principal Advisor: Mischa Wright, CLTC® (NPN: 19540864)
+- Program: RamseyTrusted Long-Term Care Pro (https://ramseytrustedltc.com)
+- Base & Licensing: Nevada-based; licensed in all 50 states
+- Contact: Mischa@MrWrightInsures.com
+- Schedule a consultation: https://calendly.com/insuredwright/web-ltc-introductory-call
+- Philosophy: "We serve, not sell." Education-first, side-by-side multi-carrier comparisons, zero pressure.
+
+## Pages
+- Home: index.html
+- Long-Term Care Planning Guide (Main): long-term-care.html
+- Other Coverage (Medicare, Life & Annuities, Disability): other-coverage.html
+- About Mischa Wright: about.html
+- How It Works / Advisory Process: process.html
+- Long-Term Care FAQ: faq.html
+- Book a Consultation: book.html
+- Client Portal (Coming Soon Placeholder): portal.html
+- Privacy Policy: privacy-policy.html
+- Disclosures: disclosures.html
+
+## Sourced Reference Data Used on This Site
+- U.S. national median annual long-term care costs (Genworth & CareScout 2024 Cost of Care Survey, released March 2025): Adult day health care $26,000; Assisted living $70,800; Homemaker services $75,504; Home health aide $77,792; Semi-private nursing home $111,325; Private nursing home $127,750.
+- Federal tax-qualified LTC benefit triggers (IRC Section 7702B): Substantial assistance with 2 of 6 Activities of Daily Living expected to last at least 90 days, or substantial supervision due to severe cognitive impairment.
+- Original Medicare skilled nursing limit (Medicare.gov): Up to 100 days per benefit period after a qualifying inpatient hospital stay when skilled care is medically necessary; does not cover ongoing custodial care.
+
+## Compliance Note
+Insurance products are subject to underwriting. Product availability, benefits, riders, guarantees, and premiums vary by carrier, state, age, health, and policy type. Guarantees are backed by the claims-paying ability of the issuing insurer. Mischa Wright Insurance Agency does not provide tax or legal advice.
